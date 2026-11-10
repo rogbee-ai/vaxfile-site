@@ -463,4 +463,62 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/moving-us-to-netherlands-vaccinations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-us-to-netherlands-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-us-to-netherlands-vaccinations.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/moving-uk-to-netherlands-vaccinations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-uk-to-netherlands-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-uk-to-netherlands-vaccinations.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/moving-romania-to-germany-vaccinations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-romania-to-germany-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-romania-to-germany-vaccinations.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/moving-turkiye-to-germany-vaccinations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-turkiye-to-germany-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-turkiye-to-germany-vaccinations.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/de/umzug-deutschland-oesterreich-impfungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/umzug-deutschland-oesterreich-impfungen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/de/umzug-deutschland-oesterreich-impfungen.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/translating-vaccination-records-abroad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/impfpass-uebersetzen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/de/impfpass-uebersetzen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/impfpass-uebersetzen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
