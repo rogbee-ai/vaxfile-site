@@ -359,6 +359,7 @@
   <url>
     <loc>https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/umzug-deutschland-niederlande-impfungen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html"/>
     <lastmod>2026-10-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -518,6 +519,31 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/translating-vaccination-records-abroad.html"/>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/moving-us-to-spain-vaccinations.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-us-to-spain-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-us-to-spain-vaccinations.html"/>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/es/mudarse-mexico-espana-vacunas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/mudarse-mexico-espana-vacunas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/es/mudarse-mexico-espana-vacunas.html"/>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/de/umzug-deutschland-niederlande-impfungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/umzug-deutschland-niederlande-impfungen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html"/>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

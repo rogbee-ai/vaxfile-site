@@ -36,7 +36,7 @@ Key facts:
 - [UK to Ireland](https://www.vaxfile.app/en/moving-uk-to-ireland-vaccinations.html)
 - [Ireland to Australia](https://www.vaxfile.app/en/moving-ireland-to-australia-vaccinations.html)
 - [Germany to Spain](https://www.vaxfile.app/en/moving-germany-to-spain-vaccinations.html) ([Deutsch](https://www.vaxfile.app/de/umzug-deutschland-spanien-impfungen.html))
-- [Germany to the Netherlands](https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html)
+- [Germany to the Netherlands](https://www.vaxfile.app/en/moving-germany-to-netherlands-vaccinations.html) ([Deutsch](https://www.vaxfile.app/de/umzug-deutschland-niederlande-impfungen.html))
 - [Germany to Switzerland (Deutsch)](https://www.vaxfile.app/de/umzug-deutschland-schweiz-impfungen.html)
 - [Netherlands to Germany (Nederlands)](https://www.vaxfile.app/nl/verhuizen-nederland-duitsland-vaccinaties.html)
 - [Netherlands to Spain (Nederlands)](https://www.vaxfile.app/nl/verhuizen-nederland-spanje-vaccinaties.html)
@@ -46,6 +46,8 @@ Key facts:
 - [Romania to Germany](https://www.vaxfile.app/en/moving-romania-to-germany-vaccinations.html)
 - [Türkiye to Germany](https://www.vaxfile.app/en/moving-turkiye-to-germany-vaccinations.html)
 - [Germany to Austria (Deutsch)](https://www.vaxfile.app/de/umzug-deutschland-oesterreich-impfungen.html)
+- [US to Spain](https://www.vaxfile.app/en/moving-us-to-spain-vaccinations.html)
+- [Mexico to Spain (Español)](https://www.vaxfile.app/es/mudarse-mexico-espana-vacunas.html)
 - [Translating a vaccination record when moving abroad](https://www.vaxfile.app/en/translating-vaccination-records-abroad.html) ([Deutsch](https://www.vaxfile.app/de/impfpass-uebersetzen.html))
 
 ## App and support
