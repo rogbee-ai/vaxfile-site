@@ -1,6 +1,6 @@
 # VaxFile
 
-> VaxFile is a mobile app (iOS and Android) for parents to keep their children's vaccination records in one place and follow the official childhood vaccination schedule of the country they live in. It is built for families who move between countries. Supported schedules: United Kingdom, Germany, Netherlands, Spain, Switzerland, Ireland, United States, Mexico, Australia, Austria, Romania, Türkiye, Denmark and Sweden. App languages: English, German, Dutch and Spanish.
+> VaxFile is a mobile app (iOS and Android) for parents to keep their children's vaccination records in one place and follow the official childhood vaccination schedule of the country they live in. It is built for families who move between countries. Supported schedules: United Kingdom, Germany, Netherlands, Spain, Switzerland, Ireland, United States, Mexico, Australia, Austria, Romania, Türkiye, Denmark, Sweden and France. App languages: English, German, Dutch, Spanish and French.
 
 Key facts:
 - Free to download. A one-time Premium purchase unlocks extra features such as scanning paper vaccination records and PDF export.
@@ -8,7 +8,7 @@ Key facts:
 - Reminders for upcoming vaccinations.
 - Data is stored in the EU (Frankfurt). Accounts are for adults (18+).
 - Made by Little Handy Apps, Berlin, Germany.
-- VaxFile does not give medical advice. The schedules summarise official sources (for example RIVM, STIKO/RKI, UKHSA, the Spanish Ministry of Health, BAG, HSE, AAP, the Australian NIP, Mexico's PRONAM, Austria's Impfplan Österreich, Romania's INSP, Türkiye's Ministry of Health, Denmark's SSI and Sweden's Folkhälsomyndigheten).
+- VaxFile does not give medical advice. The schedules summarise official sources (for example RIVM, STIKO/RKI, UKHSA, the Spanish Ministry of Health, BAG, HSE, AAP, the Australian NIP, Mexico's PRONAM, Austria's Impfplan Österreich, Romania's INSP, Türkiye's Ministry of Health, Denmark's SSI, Sweden's Folkhälsomyndigheten and France's Ministère de la Santé).
 
 ## Vaccination schedules
 
@@ -57,6 +57,7 @@ Key facts:
 
 - [Home](https://www.vaxfile.app/en/): features and screenshots
 - [Support and FAQ](https://www.vaxfile.app/en/support.html)
+- [VaxFile in French (homepage, support, privacy policy)](https://www.vaxfile.app/fr/)
 - [Privacy policy](https://www.vaxfile.app/en/privacy.html)
 - [Terms of use](https://www.vaxfile.app/en/terms.html)
 - [App Store](https://apps.apple.com/app/id6763343268)
