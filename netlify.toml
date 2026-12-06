@@ -23,6 +23,12 @@
 
 [[redirects]]
   from = "/privacy"
+  to = "/fr/privacy.html"
+  status = 302
+  conditions = {Language = ["fr"]}
+
+[[redirects]]
+  from = "/privacy"
   to = "/en/privacy.html"
   status = 302
 
@@ -43,6 +49,12 @@
   to = "/es/support.html"
   status = 302
   conditions = {Language = ["es"]}
+
+[[redirects]]
+  from = "/support"
+  to = "/fr/support.html"
+  status = 302
+  conditions = {Language = ["fr"]}
 
 [[redirects]]
   from = "/support"

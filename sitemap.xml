@@ -51,6 +51,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/support.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -62,6 +63,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/support.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -73,6 +75,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/support.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -84,8 +87,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/support.html"/>
     <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/fr/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/support.html"/>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -95,6 +111,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>yearly</changefreq>
@@ -106,6 +123,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>yearly</changefreq>
@@ -117,6 +135,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html"/>
     <lastmod>2026-10-05</lastmod>
     <changefreq>yearly</changefreq>
@@ -128,8 +147,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html"/>
     <lastmod>2026-10-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html"/>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -139,6 +171,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/terms.html"/>
     <lastmod>2026-10-04</lastmod>
     <changefreq>yearly</changefreq>
@@ -150,6 +183,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/terms.html"/>
     <lastmod>2026-10-04</lastmod>
     <changefreq>yearly</changefreq>
@@ -161,6 +195,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/terms.html"/>
     <lastmod>2026-10-04</lastmod>
     <changefreq>yearly</changefreq>
@@ -172,8 +207,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/terms.html"/>
     <lastmod>2026-10-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/fr/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/terms.html"/>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -190,6 +238,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/compare-vaccination-schedules.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/compare-vaccination-schedules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/compare-vaccination-schedules.html"/>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

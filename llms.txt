@@ -30,6 +30,7 @@ Key facts:
 
 ## Moving abroad with children
 
+- [Compare two countries' childhood vaccination schedules](https://www.vaxfile.app/en/compare-vaccination-schedules.html): free tool, differences by disease for a given month of birth
 - [US to UK](https://www.vaxfile.app/en/moving-us-to-uk-vaccinations.html)
 - [US to Germany](https://www.vaxfile.app/en/moving-us-to-germany-vaccinations.html)
 - [UK to Germany](https://www.vaxfile.app/en/moving-uk-to-germany-vaccinations.html)

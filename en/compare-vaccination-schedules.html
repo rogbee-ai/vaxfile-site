@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://www.vaxfile.app/en/compare-vaccination-schedules.html">
+  <link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/compare-vaccination-schedules.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/compare-vaccination-schedules.html" />
+  <link rel="icon" href="../assets/favicon.png" type="image/png" />
+  <title>Compare childhood vaccination schedules between countries | VaxFile</title>
+  <meta name="description" content="Moving with children? Compare the official childhood vaccination schedules of two countries, disease by disease: what's new, what's different and what's the same. 14 countries, free, no sign-up." />
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Compare vaccination schedules between two countries">
+  <meta property="og:description" content="Moving with children? See how two countries' official childhood vaccination schedules differ.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.vaxfile.app/en/compare-vaccination-schedules.html">
+  <meta property="og:image" content="https://www.vaxfile.app/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #355B4F;
+      background-color: #F6FBF8;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { color: #1A5F3A; }
+    a:focus-visible { outline: 2px solid #1A5F3A; outline-offset: 2px; border-radius: 2px; }
+
+    .site-header {
+      width: 100%;
+      height: 64px;
+      background-color: #FFFFFF;
+      border-bottom: 0.5px solid #E0E0E0;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .header-logo {
+      width: 32px;
+      height: 32px;
+      display: block;
+    }
+
+    .wordmark {
+      font-size: 17px;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      color: #1A5F3A;
+      letter-spacing: -0.5px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px 48px;
+    }
+
+    .hero {
+      padding: 48px 0 32px;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1F4D3A;
+      margin: 0 0 12px;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      font-weight: 400;
+      color: #355B4F;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .faq-section { margin-top: 40px; }
+    .faq-section:first-of-type { margin-top: 8px; }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1A5F3A;
+      margin: 0 0 12px;
+      line-height: 1.3;
+    }
+
+    details {
+      border-bottom: 1px solid #E0E0E0;
+      padding: 0;
+    }
+    details:first-of-type { border-top: 1px solid #E0E0E0; }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 32px 16px 0;
+      font-size: 16px;
+      font-weight: 500;
+      color: #1F4D3A;
+      position: relative;
+      line-height: 1.4;
+    }
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 22px;
+      font-weight: 400;
+      color: #1A5F3A;
+      line-height: 1;
+      transition: transform 0.15s ease;
+    }
+    details[open] summary::after {
+      content: "−";
+    }
+
+    summary:focus-visible {
+      outline: 2px solid #1A5F3A;
+      outline-offset: -2px;
+      border-radius: 2px;
+    }
+
+    .answer {
+      padding: 0 32px 20px 0;
+      font-size: 16px;
+      font-weight: 400;
+      color: #355B4F;
+      line-height: 1.55;
+    }
+    .answer p { margin: 0 0 10px; }
+    .answer p:last-child { margin: 0; }
+
+    .contact-card {
+      margin-top: 48px;
+      background-color: #E8F5EE;
+      border-radius: 12px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      color: #1F4D3A;
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 15px;
+      color: #355B4F;
+    }
+
+    .contact-card a {
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+
+    .site-footer {
+      width: 100%;
+      background-color: #FFFFFF;
+      border-top: 1px solid #E0E0E0;
+      padding: 24px 16px;
+      margin-top: 48px;
+    }
+
+    .footer-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .appstore-badge { display: inline-block; }
+    .appstore-badge img { height: 40px; width: auto; display: block; }
+
+    .footer-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: #1A5F3A;
+      text-decoration: none;
+    }
+    .footer-link:hover { text-decoration: underline; }
+
+    .copyright {
+      font-size: 12px;
+      font-weight: 400;
+      color: #888888;
+      margin: 0;
+    }
+
+    @media (min-width: 640px) {
+      .footer-row {
+        flex-direction: row;
+        gap: 24px;
+      }
+      h1 { font-size: 36px; }
+    }
+  
+    .lang-switcher { position: relative; display: inline-block; }
+    .lang-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 500; color: #1A5F3A; background: transparent; border: none; border-radius: 999px; cursor: pointer; transition: background-color 0.15s ease; }
+    .lang-btn:hover { background-color: #E8F5EE; }
+    .lang-btn svg { flex-shrink: 0; }
+    .lang-dropdown { display: none; position: absolute; top: calc(100% + 6px); right: 0; min-width: 110px; background: #FFFFFF; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.10); overflow: hidden; z-index: 100; }
+    .lang-switcher.open .lang-dropdown { display: block; }
+    .lang-option { display: block; width: 100%; padding: 10px 16px; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 400; color: #355B4F; background: transparent; border: none; text-align: left; cursor: pointer; text-decoration: none; transition: background-color 0.1s ease; }
+    .lang-option:hover { background-color: #E8F5EE; color: #1A5F3A; }
+    .lang-option.active { font-weight: 500; color: #1A5F3A; }
+
+      .meta-line { font-size: 14px; color: #5B7A70; margin: 12px 0 0; }
+    section.block { margin-top: 40px; }
+    section.block p { margin: 0 0 12px; }
+    section.block ul { margin: 0 0 12px; padding-left: 20px; }
+    section.block li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 12px; }
+    table.schedule { width: 100%; border-collapse: collapse; font-size: 15px; background: #FFFFFF; border-radius: 12px; overflow: hidden; }
+    table.schedule th, table.schedule td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid #E0E0E0; }
+    table.schedule th { background: #E8F5EE; color: #1F4D3A; font-weight: 700; font-size: 14px; }
+    table.schedule td.age { font-weight: 700; color: #1F4D3A; white-space: nowrap; }
+    table.schedule tr:last-child td { border-bottom: none; }
+    .small { font-size: 14px; color: #5B7A70; }
+    .cohort { background: #FFFFFF; border: 1px solid #E0E0E0; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+    .cohort h3 { font-size: 16px; margin: 0 0 6px; color: #1F4D3A; }
+    .cohort p { margin: 0; }
+    .cta-card { margin-top: 48px; background-color: #E8F5EE; border-radius: 12px; padding: 28px 24px; }
+    .cta-card h2 { color: #1F4D3A; margin: 0 0 8px; }
+    .cta-card p { margin: 0 0 16px; }
+    .cta-badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .disclaimer { margin-top: 40px; font-size: 14px; color: #5B7A70; border-top: 1px solid #E0E0E0; padding-top: 20px; }
+    .disclaimer p { margin: 0 0 10px; }
+    @media (max-width: 600px) {
+      table.schedule thead { display: none; }
+      table.schedule, table.schedule tbody, table.schedule tr, table.schedule td { display: block; width: 100%; }
+      table.schedule tr { border-bottom: 1px solid #E0E0E0; padding: 12px 14px; }
+      table.schedule td { border: none; padding: 0; }
+      table.schedule td.age { white-space: normal; margin-bottom: 4px; }
+      table.schedule td:nth-child(3) { font-size: 14px; color: #5B7A70; margin-top: 6px; }
+      table.schedule td:nth-child(3)::before { content: "Protects against: "; font-weight: 500; }
+    }
+    .country-card { display: block; background: #FFFFFF; border: 1px solid #E0E0E0; border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; text-decoration: none; color: inherit; }
+    .country-card:hover { border-color: #1A5F3A; }
+    .country-card h3 { margin: 0 0 4px; font-size: 18px; color: #1A5F3A; }
+    .country-card p { margin: 0; }
+    .country-card .langs { margin-top: 8px; font-size: 14px; color: #5B7A70; }
+    /* form */
+    section.block .cmp-form { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px 10px; align-items: end; }
+    section.block .cmp-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+    section.block .cmp-field label, section.block .cmp-label { font-size: 14px; font-weight: 500; color: #1F4D3A; }
+    section.block .cmp-born { grid-column: 1 / -1; }
+    section.block .cmp-born-row { display: flex; gap: 10px; }
+    section.block .cmp-form select {
+      -webkit-appearance: none; appearance: none;
+      font: inherit; font-size: 16px; color: #1F4D3A; background-color: #FFFFFF;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%231A5F3A' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 12px center; background-size: 12px 12px;
+      border: 1px solid #C9DDD2; border-radius: 10px; padding: 10px 34px 10px 12px; width: 100%; min-width: 0; height: 44px; cursor: pointer;
+    }
+    section.block .cmp-born-row select { flex: 1; max-width: 180px; }
+    section.block .cmp-form select:hover { border-color: #9DBFAE; }
+    section.block .cmp-form select:focus-visible { outline: 2px solid #1A5F3A; outline-offset: 1px; }
+    section.block .cmp-swap { font: inherit; font-size: 18px; line-height: 1; color: #1A5F3A; background: #FFFFFF; border: 1px solid #C9DDD2; border-radius: 10px; width: 44px; height: 44px; cursor: pointer; }
+    section.block .cmp-swap:hover { background: #E8F5EE; }
+    section.block .cmp-privacy { font-size: 14px; color: #5B7A6E; margin: 18px 0 0; }
+
+    /* results */
+    section.block.cmp-result:empty { display: none; }
+    section.block .cmp-summary { font-size: 17px; color: #1F4D3A; margin: 0 0 16px; }
+    section.block .cmp-group { margin: 52px 0 0; }
+    section.block .cmp-group > h2 { display: flex; align-items: center; gap: 10px; font-size: 22px; color: #1F2A26; margin: 0 0 4px; }
+    section.block .cmp-mark { flex: none; width: 12px; height: 12px; border-radius: 50%; }
+    section.block .cmp-new .cmp-mark { background: #2F6FB0; }
+    section.block .cmp-diff .cmp-mark { background: #C98A1B; }
+    section.block .cmp-old .cmp-mark { background: #A9B8B1; }
+    section.block .cmp-group > p.cmp-hint { margin: 0 0 14px 22px; font-size: 15px; color: #5B7A6E; }
+    section.block .cmp-row { background: #FFFFFF; border: 1px solid #DCE7E1; border-radius: 14px; padding: 18px 20px; margin: 0 0 14px; }
+    section.block .cmp-new .cmp-row { border-left: 4px solid #2F6FB0; }
+    section.block .cmp-diff .cmp-row { border-left: 4px solid #C98A1B; }
+    section.block .cmp-old .cmp-row { border-left: 4px solid #A9B8B1; }
+    section.block .cmp-row h3 { font-size: 19px; font-weight: 700; color: #1F2A26; margin: 0 0 16px; line-height: 1.3; }
+    section.block .cmp-ico { flex: none; width: 18px; height: 18px; margin-top: 2px; }
+    section.block .cmp-badge { display: inline-flex; gap: 8px; align-items: flex-start; font-size: 15px; font-weight: 500; color: #7A4F00; background: #FFF4DD; border-radius: 8px; padding: 6px 10px; margin: 0 0 20px; }
+    section.block .cmp-badge .cmp-ico { color: #C98A1B; }
+    section.block .cmp-past { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; color: #355B4F; background: #EEF4F1; border-radius: 8px; padding: 8px 10px; margin: 0 0 20px; }
+    section.block .cmp-past .cmp-ico { color: #7E968B; }
+    section.block .cmp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+    section.block .cmp-cols-1 { grid-template-columns: minmax(0, 360px); }
+    section.block .cmp-col-title { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: #1F2A26; margin: 0; padding: 0 0 8px; border-bottom: 2px solid #DCE7E1; }
+    section.block .cmp-flag { font-size: 18px; line-height: 1; }
+    section.block .cmp-row .cmp-doses { list-style: none; margin: 0; padding: 0; }
+    section.block .cmp-doses li { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid #EEF2F0; }
+    section.block .cmp-doses li:last-child { border-bottom: none; }
+    section.block .cmp-age { font-size: 16px; font-weight: 700; color: #1F2A26; }
+    section.block .cmp-vac { font-size: 14px; color: #5B7A6E; }
+    section.block .cmp-note { flex-basis: 100%; font-size: 13px; color: #6B8579; line-height: 1.4; }
+    section.block .cmp-none { color: #6B8579; font-size: 15px; margin: 0; padding: 9px 0; font-style: italic; }
+    section.block .cmp-same { margin-top: 28px; }
+    section.block .cmp-same summary { font-size: 17px; font-weight: 700; color: #1F2A26; }
+    section.block .cmp-same .cmp-row { margin-top: 10px; }
+    section.block .cmp-seasonal { margin: 36px 0 0; }
+    section.block .cmp-seasonal h2 { font-size: 22px; color: #1F2A26; margin-bottom: 4px; }
+    section.block .cmp-seasonal .cmp-hint { margin: 0 0 12px; font-size: 15px; color: #5B7A6E; }
+    section.block .cmp-seasonal p { margin: 0 0 10px; font-size: 15px; }
+    section.block .cmp-seasonal strong .cmp-flag { margin-right: 6px; }
+    section.block .cmp-close { margin: 32px 0 0; padding: 20px 24px; background: #E8F5EE; border-radius: 12px; color: #1F4D3A; }
+    section.block .cmp-close p { margin: 0 0 8px; }
+    section.block .cmp-close p:last-child { margin: 0; }
+    section.block .cmp-link-btn { font: inherit; font-size: 14px; color: #1A5F3A; background: #FFFFFF; border: 1px solid #C9DDD2; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+    #cmp-sources p { margin: 0 0 8px; }
+    @media (max-width: 560px) {
+      section.block .cmp-form { grid-template-columns: 1fr; }
+      section.block .cmp-swap { justify-self: start; }
+      section.block .cmp-born-row select { max-width: none; }
+      section.block .cmp-cols { grid-template-columns: 1fr; gap: 18px; }
+      section.block .cmp-row { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" aria-label="VaxFile home" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+        <img src="../assets/icon.png" alt="VaxFile logo" class="header-logo" width="32" height="32" />
+        <span class="wordmark">VaxFile</span>
+      </a>
+                      <div class="lang-switcher" id="lang-switcher">
+        <button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false">
+          EN
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="#1A5F3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="lang-dropdown" role="menu">
+            <a class="lang-option active" href="#" role="menuitem">EN</a>
+            <a class="lang-option" href="/de/" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','de')">DE</a>
+            <a class="lang-option" href="/es/" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','es')">ES</a>
+            <a class="lang-option" href="/nl/" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','nl')">NL</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Compare vaccination schedules between two countries</h1>
+      <p class="hero-sub">Moving with children? Pick the country you're leaving, the country you're moving to and your child's month of birth. You'll see how the two official childhood schedules differ, disease by disease.</p>
+    </section>
+
+    <section class="block cmp-form-wrap" aria-label="Choose countries">
+      <form id="cmp-form" class="cmp-form" onsubmit="return false">
+        <div class="cmp-field">
+          <label for="cmp-from">Moving from</label>
+          <select id="cmp-from" name="from"><option value="">Choose a country</option></select>
+        </div>
+        <button type="button" class="cmp-swap" id="cmp-swap" aria-label="Swap countries" title="Swap countries">⇄</button>
+        <div class="cmp-field">
+          <label for="cmp-to">Moving to</label>
+          <select id="cmp-to" name="to"><option value="">Choose a country</option></select>
+        </div>
+        <div class="cmp-field cmp-born">
+          <span class="cmp-label" id="cmp-born-label">Child's month of birth</span>
+          <div class="cmp-born-row" role="group" aria-labelledby="cmp-born-label">
+            <select id="cmp-month" aria-label="Month of birth"><option value="">Month</option></select>
+            <select id="cmp-year" aria-label="Year of birth"><option value="">Year</option></select>
+          </div>
+        </div>
+      </form>
+      <p class="cmp-privacy">Nothing you choose here is stored or sent anywhere. The comparison runs in your browser.</p>
+    </section>
+
+    <section id="cmp-result" class="block cmp-result" aria-live="polite">
+      <noscript><p>This comparison needs JavaScript. You can read each country's schedule on the <a href="/en/vaccination-schedules.html">schedules page</a>.</p></noscript>
+    </section>
+
+    <section class="cta-card" aria-labelledby="cta">
+      <h2 id="cta">Track your child's actual doses across countries in VaxFile</h2>
+      <p>This page compares the official schedules. VaxFile keeps the doses your child actually had, from every country, and shows what's still due where you live now. Free on iOS and Android.</p>
+      <div class="cta-badges">
+        <a href="https://apps.apple.com/app/apple-store/id6763343268?pt=128817231&ct=site-en-compare&mt=8" class="appstore-badge" aria-label="Download VaxFile on the App Store">
+          <img src="../assets/download-on-the-app-store.svg" alt="Download on the App Store" style="height: 52px; width: auto; display: block;">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.vaxfile.app&referrer=utm_source%3Dvaxfile-site%26utm_medium%3Den%26utm_campaign%3Dcompare" class="appstore-badge" aria-label="Get VaxFile on Google Play">
+          <img src="../assets/google-play-badge.png" alt="Get it on Google Play" style="height: 52px; width: auto; display: block;">
+        </a>
+      </div>
+    </section>
+
+    <section class="disclaimer" aria-label="Sources and disclaimer">
+      <div id="cmp-sources"></div>
+      <p>This page compares official vaccination schedules for information only. It isn't medical advice. Your doctor or nurse decides which vaccines your child needs.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-row">
+        <a href="https://apps.apple.com/app/apple-store/id6763343268?pt=128817231&ct=site-en-compare&mt=8" class="appstore-badge" aria-label="Download VaxFile on the App Store">
+          <img
+            src="../assets/download-on-the-app-store.svg" style="height: 52px; width: auto; display: block;"
+            alt="Download on the App Store"
+          />
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.vaxfile.app&referrer=utm_source%3Dvaxfile-site%26utm_medium%3Den%26utm_campaign%3Dcompare" class="appstore-badge" aria-label="Get VaxFile on Google Play">
+          <img src="../assets/google-play-badge.png" alt="Get it on Google Play" style="height: 52px; width: auto; display: block;">
+        </a>
+        <a href="vaccination-schedules.html" class="footer-link">Vaccination schedules</a>
+        <a href="support.html" class="footer-link">Support</a>
+        <a href="privacy.html" class="footer-link">Privacy</a>
+        <a href="terms.html" class="footer-link">Terms</a>
+        <a href="impressum.html" class="footer-link">Impressum</a>
+      </div>
+      <p class="copyright">© 2026 Little Handy Apps. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var switcher = document.getElementById('lang-switcher');
+      var btn = document.getElementById('lang-btn');
+      if (!switcher || !btn) return;
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var open = switcher.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function() {
+        switcher.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          switcher.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+  <script>
+  (function () {
+    var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var $ = function (id) { return document.getElementById(id); };
+    var fromSel = $('cmp-from'), toSel = $('cmp-to'), mSel = $('cmp-month'), ySel = $('cmp-year');
+    var out = $('cmp-result'), srcBox = $('cmp-sources');
+    var DATA = null;
+    var CHILD_WEEKS = 0, FROM = '', TO = '';
+    function flag(cc) { return cc.replace(/./g, function (c) { return String.fromCodePoint(127397 + c.charCodeAt(0)); }); }
+    var ICON_DIFF = '<svg class="cmp-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><rect x="9" y="4.5" width="2" height="7" rx="1" fill="#fff"/><circle cx="10" cy="14.6" r="1.25" fill="#fff"/></svg>';
+    var ICON_INFO = '<svg class="cmp-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><circle cx="10" cy="5.8" r="1.25" fill="#fff"/><rect x="9" y="8.5" width="2" height="7" rx="1" fill="#fff"/></svg>';
+    function childAge() {
+      var y = Math.floor(CHILD_WEEKS / 52);
+      if (y >= 2) return plural(y, 'year', 'years');
+      var m = Math.floor(CHILD_WEEKS / 4.33);
+      return plural(m, 'month', 'months');
+    }
+
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+    function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+    // Same formula as the app: years = floor(w/52), months = round((w % 52) / 4.33)
+    function age(w) {
+      if (w === 0) return 'At birth';
+      var y = Math.floor(w / 52), m = Math.round((w % 52) / 4.33);
+      if (m === 12) { y += 1; m = 0; }
+      if (y === 0 && m === 0) return plural(w, 'week', 'weeks');
+      if (y === 0) return plural(m, 'month', 'months');
+      if (m === 0) return plural(y, 'year', 'years');
+      return plural(y, 'year', 'years') + ' ' + plural(m, 'month', 'months');
+    }
+    function joinNames(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+
+    function pickTemplate(c, born) {
+      var key = born + '-01';
+      for (var i = 0; i < c.templates.length; i++) {
+        var t = c.templates[i];
+        if ((!t.from || t.from <= key) && (!t.until || key <= t.until)) return t;
+      }
+      return null;
+    }
+    // disease -> sorted doses [{w, v:[names], notes:[...]}], one entry per week
+    function byDisease(t) {
+      var map = {};
+      t.items.forEach(function (it) {
+        it.d.forEach(function (d) {
+          var list = map[d] || (map[d] = []);
+          var e = list.filter(function (x) { return x.w === it.w; })[0];
+          if (!e) { e = { w: it.w, v: [], notes: [] }; list.push(e); }
+          if (e.v.indexOf(it.v) < 0) e.v.push(it.v);
+          if (it.note && e.notes.indexOf(it.note) < 0) e.notes.push(it.note);
+        });
+      });
+      Object.keys(map).forEach(function (d) { map[d].sort(function (a, b) { return a.w - b.w; }); });
+      return map;
+    }
+    function similar(a, b) {
+      if (a.length !== b.length) return false;
+      for (var i = 0; i < a.length; i++) {
+        var tol = Math.min(a[i].w, b[i].w) < 52 ? 4 : 13;
+        if (Math.abs(a[i].w - b[i].w) > tol) return false;
+      }
+      return true;
+    }
+    function doseList(list) {
+      if (!list || !list.length) return '<p class="cmp-none">Not in this schedule</p>';
+      return '<ul class="cmp-doses">' + list.map(function (e) {
+        return '<li><span class="cmp-age">' + esc(age(e.w)) + '</span><span class="cmp-vac">' + esc(e.v.join(', ')) + '</span>' +
+          e.notes.map(function (n) { return '<span class="cmp-note">' + esc(n) + '</span>'; }).join('') + '</li>';
+      }).join('') + '</ul>';
+    }
+    // merge vaccine names and notes of grouped diseases per week
+    function mergeLists(lists) {
+      var base = JSON.parse(JSON.stringify(lists[0] || []));
+      lists.slice(1).forEach(function (l) {
+        (l || []).forEach(function (e, i) {
+          if (!base[i]) return;
+          e.v.forEach(function (v) { if (base[i].v.indexOf(v) < 0) base[i].v.push(v); });
+          e.notes.forEach(function (n) { if (base[i].notes.indexOf(n) < 0) base[i].notes.push(n); });
+        });
+      });
+      return base;
+    }
+    function row(g, fromName, toName, showFrom, showTo) {
+      var a = mergeLists(g.codes.map(function (c) { return g.A[c]; }));
+      var b = mergeLists(g.codes.map(function (c) { return g.B[c]; }));
+      var cols = '';
+      if (showFrom) cols += '<div class="cmp-col"><p class="cmp-col-title"><span class="cmp-flag" aria-hidden="true">' + flag(FROM) + '</span>' + esc(fromName) + '</p>' + doseList(a) + '</div>';
+      if (showTo) cols += '<div class="cmp-col"><p class="cmp-col-title"><span class="cmp-flag" aria-hidden="true">' + flag(TO) + '</span>' + esc(toName) + '</p>' + doseList(b) + '</div>';
+      var label = g.names.indexOf('Meningococcal C') >= 0 && g.names.indexOf('Meningococcal A, W and Y') >= 0
+        ? joinNames(g.names.filter(function (n) { return n !== 'Meningococcal C' && n !== 'Meningococcal A, W and Y'; }).concat(['Meningococcal A, C, W and Y']))
+        : joinNames(g.names);
+      var count = '';
+      if (showFrom && showTo && g.cat === 'diff') {
+        count = a.length === b.length
+          ? '<p class="cmp-badge">' + ICON_DIFF + '<span>Same number of doses (' + a.length + '), at different ages</span></p>'
+          : '<p class="cmp-badge">' + ICON_DIFF + '<span>' + esc(fromName) + ': ' + plural(a.length, 'dose', 'doses') + ' \u00b7 ' + esc(toName) + ': ' + plural(b.length, 'dose', 'doses') + '</span></p>';
+      }
+      var past = '';
+      if (CHILD_WEEKS > 0) {
+        var shown = (showFrom ? a : []).concat(showTo ? b : []);
+        if (shown.length && shown.every(function (e) { return e.w < CHILD_WEEKS; })) {
+          past = '<p class="cmp-past">' + ICON_INFO + '<span>All these doses fall before your child\u2019s current age (about ' + esc(childAge()) + '). Whether a catch-up dose is offered is up to your doctor.</span></p>';
+        }
+      }
+      return '<div class="cmp-row"><h3>' + esc(label) + '</h3>' + count + past + '<div class="cmp-cols' + (showFrom && showTo ? '' : ' cmp-cols-1') + '">' + cols + '</div></div>';
+    }
+
+    function render() {
+      var from = fromSel.value, to = toSel.value, m = mSel.value, y = ySel.value;
+      var params = new URLSearchParams();
+      if (from) params.set('from', from);
+      if (to) params.set('to', to);
+      if (y && m) params.set('born', y + '-' + m);
+      var qs = params.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+      srcBox.innerHTML = '';
+      if (!from || !to || !m || !y) { out.innerHTML = ''; return; }
+      var CF = DATA.countries[from], CT = DATA.countries[to];
+      if (from === to) { out.innerHTML = '<p class="cmp-summary">Choose two different countries.</p>'; return; }
+      var born = y + '-' + m;
+      FROM = from; TO = to;
+      CHILD_WEEKS = Math.floor((Date.now() - new Date(parseInt(y, 10), parseInt(m, 10) - 1, 1).getTime()) / (7 * 864e5));
+      var tA = pickTemplate(CF, born), tB = pickTemplate(CT, born);
+      if (!tA || !tB) { out.innerHTML = '<p class="cmp-summary">No schedule found for this month of birth.</p>'; return; }
+      var A = byDisease(tA), B = byDisease(tB);
+      var seasonal = DATA.seasonal;
+      var names = {}; DATA.diseases.forEach(function (d) { names[d[0]] = d[1]; });
+
+      var cats = { onlyNew: [], diff: [], onlyOld: [], same: [] };
+      var index = {};
+      DATA.diseases.forEach(function (d) {
+        var code = d[0];
+        if (seasonal.indexOf(code) >= 0) return;
+        var a = A[code], b = B[code];
+        if (!a && !b) return;
+        var cat = !a ? 'onlyNew' : !b ? 'onlyOld' : similar(a, b) ? 'same' : 'diff';
+        var sig = cat + '|' + JSON.stringify((a || []).map(function (e) { return e.w; })) + '|' + JSON.stringify((b || []).map(function (e) { return e.w; }));
+        var g = index[sig];
+        if (!g) { g = index[sig] = { codes: [], names: [], A: A, B: B, cat: cat }; cats[cat].push(g); }
+        g.codes.push(code); g.names.push(names[code]);
+      });
+
+      var fn = CF.name, tn = CT.name;
+      var monthName = MONTHS[parseInt(m, 10) - 1];
+      var h = '<p class="cmp-summary">Moving from <strong>' + esc(fn) + '</strong> to <strong>' + esc(tn) + '</strong>, for a child born in ' + esc(monthName + ' ' + y) + '. ' +
+        'Differences below are between the two official schedules, not your child’s own record.</p>';
+      h += '<p><button type="button" class="cmp-link-btn" id="cmp-copy">Copy link to this comparison</button></p>';
+
+      function section(list, title, hint, showFrom, showTo, kind) {
+        if (!list.length) return '';
+        return '<div class="cmp-group cmp-' + kind + '"><h2><span class="cmp-mark" aria-hidden="true"></span>' + esc(title) + '</h2><p class="cmp-hint">' + esc(hint) + '</p>' +
+          list.map(function (g) { return row(g, fn, tn, showFrom, showTo); }).join('') + '</div>';
+      }
+      h += section(cats.onlyNew, 'In the ' + tn + ' schedule, not in the ' + fn + ' schedule',
+        'Vaccines the new country’s routine schedule includes that the old one doesn’t.', false, true, 'new');
+      h += section(cats.diff, 'In both schedules, but different',
+        'A different number of doses, or doses at different ages.', true, true, 'diff');
+      h += section(cats.onlyOld, 'Only in the ' + fn + ' schedule',
+        'For your information: the new country’s routine schedule doesn’t include these.', true, false, 'old');
+      if (!cats.onlyNew.length && !cats.diff.length && !cats.onlyOld.length) {
+        h += '<p class="cmp-summary">The two schedules match closely for this month of birth.</p>';
+      }
+      if (cats.same.length) {
+        h += '<details class="cmp-same"><summary>Similar in both schedules (' + cats.same.length + ')</summary>' +
+          cats.same.map(function (g) { return row(g, fn, tn, true, true); }).join('') + '</details>';
+      }
+      // Flu and RSV: seasonal, shown per country
+      h += '<div class="cmp-seasonal"><h2>Flu and RSV</h2><p class="cmp-hint">Seasonal, so not compared by age.</p>';
+      [[CF, A], [CT, B]].forEach(function (pair) {
+        var parts = seasonal.map(function (code) {
+          var l = pair[1][code];
+          if (!l) return names[code] + ': not in the routine childhood schedule.';
+          return names[code] + ': ' + l.map(function (e) { return e.notes.length ? e.notes.join(' ') : 'from ' + age(e.w).toLowerCase(); }).join('; ') + (/[.]$/.test(l[l.length - 1].notes.join(' ')) ? '' : '.');
+        });
+        h += '<p><strong><span class="cmp-flag" aria-hidden="true">' + flag(pair[0] === CF ? from : to) + '</span>' + esc(pair[0].name) + ':</strong> ' + esc(parts.join(' ')) + '</p>';
+      });
+      h += '</div>';
+      h += '<div class="cmp-close"><p>Take your child’s vaccination record to your new doctor; they decide what’s needed.</p>' +
+        '<p>Full schedules: <a href="' + CF.page + '">' + esc(fn) + '</a> · <a href="' + CT.page + '">' + esc(tn) + '</a></p></div>';
+      out.innerHTML = h;
+
+      srcBox.innerHTML = [CF, CT].map(function (c) {
+        return '<p><strong>' + esc(c.name) + ' sources:</strong> ' + c.sources.map(function (s) {
+          return '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.label) + '</a>';
+        }).join(' · ') + '. Last checked: ' + esc(c.lastChecked) + '.</p>';
+      }).join('');
+      var copy = $('cmp-copy');
+      if (copy) copy.addEventListener('click', function () {
+        var url = location.href;
+        if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { copy.textContent = 'Link copied'; });
+        else { window.prompt('Copy this link:', url); }
+      });
+    }
+
+    function init(data) {
+      DATA = data;
+      var codes = Object.keys(data.countries).sort(function (a, b) { return data.countries[a].name.localeCompare(data.countries[b].name); });
+      codes.forEach(function (c) {
+        [fromSel, toSel].forEach(function (s) { var o = document.createElement('option'); o.value = c; o.textContent = data.countries[c].name; s.appendChild(o); });
+      });
+      MONTHS.forEach(function (n, i) { var o = document.createElement('option'); o.value = (i < 9 ? '0' : '') + (i + 1); o.textContent = n; mSel.appendChild(o); });
+      var now = new Date().getFullYear();
+      for (var yy = now; yy >= now - 17; yy--) { var o = document.createElement('option'); o.value = String(yy); o.textContent = yy; ySel.appendChild(o); }
+      var p = new URLSearchParams(location.search);
+      if (data.countries[p.get('from')]) fromSel.value = p.get('from');
+      if (data.countries[p.get('to')]) toSel.value = p.get('to');
+      var b = /^(\d{4})-(\d{2})$/.exec(p.get('born') || '');
+      if (b) { ySel.value = b[1]; mSel.value = b[2]; }
+      [fromSel, toSel, mSel, ySel].forEach(function (s) { s.addEventListener('change', render); });
+      $('cmp-swap').addEventListener('click', function () { var t = fromSel.value; fromSel.value = toSel.value; toSel.value = t; render(); });
+      render();
+    }
+    fetch('../data/schedules.json').then(function (r) { return r.json(); }).then(init).catch(function () {
+      out.innerHTML = '<p class="cmp-summary">The schedules couldn’t be loaded. Please reload the page, or see the <a href="/en/vaccination-schedules.html">schedules page</a>.</p>';
+    });
+  })();
+  </script>
+</body>
+</html>

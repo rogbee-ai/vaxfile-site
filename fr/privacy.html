@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://www.vaxfile.app/fr/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/privacy.html" />
+  <link rel="alternate" hreflang="de" href="https://www.vaxfile.app/de/privacy.html" />
+  <link rel="alternate" hreflang="es" href="https://www.vaxfile.app/es/privacy.html" />
+  <link rel="alternate" hreflang="nl" href="https://www.vaxfile.app/nl/privacy.html" />
+  <link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/privacy.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/privacy.html" />
+  <link rel="icon" href="../assets/favicon.png" type="image/png" />
+  <title>Politique de confidentialité — VaxFile</title>
+  <meta name="description" content="Politique de confidentialité de VaxFile — quelles données Little Handy Apps traite, pourquoi, et vos droits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #355B4F;
+      background-color: #F6FBF8;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { color: #1A5F3A; }
+    a:focus-visible { outline: 2px solid #1A5F3A; outline-offset: 2px; border-radius: 2px; }
+
+    .site-header {
+      width: 100%;
+      height: 64px;
+      background-color: #FFFFFF;
+      border-bottom: 0.5px solid #E0E0E0;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .header-logo {
+      width: 32px;
+      height: 32px;
+      display: block;
+    }
+
+    .wordmark {
+      font-size: 17px;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      color: #1A5F3A;
+      letter-spacing: -0.5px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px 48px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1F4D3A;
+      margin: 40px 0 8px;
+      line-height: 1.2;
+    }
+
+    .updated {
+      font-size: 13px;
+      font-weight: 400;
+      color: #888888;
+      margin: 0 0 32px;
+    }
+
+    section { margin-top: 32px; }
+    section:first-of-type { margin-top: 0; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1F4D3A;
+      margin: 0 0 12px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1F4D3A;
+      margin: 20px 0 8px;
+    }
+
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    .contact-canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 0 0 16px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+
+    .site-footer {
+      width: 100%;
+      background-color: #FFFFFF;
+      border-top: 1px solid #E0E0E0;
+      padding: 24px 16px;
+      margin-top: 48px;
+    }
+
+    .footer-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .appstore-badge { display: inline-block; }
+    .appstore-badge img { height: 40px; width: auto; display: block; }
+
+    .footer-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: #1A5F3A;
+      text-decoration: none;
+    }
+    .footer-link:hover { text-decoration: underline; }
+
+    .copyright {
+      font-size: 12px;
+      font-weight: 400;
+      color: #888888;
+      margin: 0;
+      margin-top: -4px;
+    }
+
+    @media (min-width: 640px) {
+      .footer-row {
+        flex-direction: row;
+        gap: 24px;
+      }
+    }
+  
+    .lang-switcher { position: relative; display: inline-block; }
+    .lang-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 500; color: #1A5F3A; background: transparent; border: none; border-radius: 999px; cursor: pointer; transition: background-color 0.15s ease; }
+    .lang-btn:hover { background-color: #E8F5EE; }
+    .lang-btn svg { flex-shrink: 0; }
+    .lang-dropdown { display: none; position: absolute; top: calc(100% + 6px); right: 0; min-width: 110px; background: #FFFFFF; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.10); overflow: hidden; z-index: 100; }
+    .lang-switcher.open .lang-dropdown { display: block; }
+    .lang-option { display: block; width: 100%; padding: 10px 16px; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 400; color: #355B4F; background: transparent; border: none; text-align: left; cursor: pointer; text-decoration: none; transition: background-color 0.1s ease; }
+    .lang-option:hover { background-color: #E8F5EE; color: #1A5F3A; }
+    .lang-option.active { font-weight: 500; color: #1A5F3A; }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" aria-label="Accueil VaxFile" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+        <img src="../assets/icon.png" alt="Logo VaxFile" class="header-logo" width="32" height="32" />
+        <span class="wordmark">VaxFile</span>
+      </a>
+                      <div class="lang-switcher" id="lang-switcher">
+        <button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false">
+          FR
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="#1A5F3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="lang-dropdown" role="menu">
+            <a class="lang-option" href="/en/privacy.html" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','en')">EN</a>
+            <a class="lang-option" href="/de/privacy.html" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','de')">DE</a>
+            <a class="lang-option" href="/es/privacy.html" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','es')">ES</a>
+            <a class="lang-option" href="/nl/privacy.html" role="menuitem" onclick="sessionStorage.setItem('vaxfile-lang','nl')">NL</a>
+            <a class="lang-option active" href="#" role="menuitem">FR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : novembre 2026</p>
+
+    <section>
+      <h2>1. Qui nous sommes</h2>
+      <p>VaxFile est une application de carnet de vaccination de Little Handy Apps. Le responsable du traitement de vos données est :</p>
+      <canvas
+        id="contact-canvas"
+        class="contact-canvas"
+        aria-label="Adresse de contact"
+        role="img"
+      ></canvas>
+      <p>E-mail : <a href="mailto:support@vaxfile.app">support@vaxfile.app</a></p>
+    </section>
+
+    <section>
+      <h2>2. Quelles données nous traitons</h2>
+      <p><strong>Données de compte :</strong> votre adresse e-mail et votre mot de passe (enregistré uniquement sous forme de hachage sécurisé).</p>
+      <p><strong>Se connecter avec Apple :</strong> si vous vous connectez avec Apple, Apple confirme votre identité et nous transmet deux informations : un identifiant utilisateur unique et une adresse e-mail. Si vous choisissez «&nbsp;Masquer mon adresse e-mail&nbsp;», il s&rsquo;agit d&rsquo;une adresse relais privée d&rsquo;Apple qui transfère les messages vers votre adresse réelle. Nous ne recevons ni votre nom ni votre mot de passe Apple. Nous utilisons ces données pour créer et gérer votre compte (contrat, art. 6, par. 1, point b), du RGPD). Lorsque vous supprimez votre compte VaxFile, nous supprimons ces données. Pour déconnecter également VaxFile de votre compte Apple, allez dans les Réglages de votre iPhone &rarr; votre nom &rarr; Se connecter avec Apple.</p>
+      <p><strong>Profils familiaux :</strong> le nom, la date de naissance, le pays et, si vous le souhaitez, la photo de chaque personne que vous ajoutez.</p>
+      <p><strong>Données de vaccination :</strong> le vaccin, la date, la dose, la personne qui l&rsquo;a administré et vos notes. Les données de vaccination sont des données de santé, une catégorie particulière de données à caractère personnel au sens du RGPD.</p>
+      <p><strong>Documents scannés (facultatif, Premium) :</strong> les photos de documents de vaccination que vous choisissez de scanner.</p>
+      <p><strong>Statistiques d&rsquo;utilisation (facultatif) :</strong> uniquement si vous les acceptez. Les fonctionnalités que vous utilisez et la fréquence à laquelle vous ouvrez l&rsquo;application, associées à l&rsquo;identifiant de votre compte mais pas à votre adresse e-mail, ainsi que des informations techniques sur l&rsquo;appareil. Aucune donnée de vaccination, aucune adresse IP et aucune localisation. Cela comprend des rapports d&rsquo;erreur techniques lorsqu&rsquo;un problème survient dans l&rsquo;application, par exemple le type d&rsquo;erreur, un message d&rsquo;erreur technique et l&rsquo;écran concerné. Ils ne contiennent ni noms ni données de vaccination.</p>
+      <p><strong>Achats :</strong> si vous achetez Premium, l&rsquo;identifiant de votre compte et les détails de l&rsquo;achat.</p>
+      <p><strong>Uniquement sur votre appareil :</strong> les rappels de vaccination, les entrées de calendrier et les exports PDF sont créés sur votre appareil. Nous ne les recevons pas.</p>
+    </section>
+
+    <section>
+      <h2>3. Pourquoi nous les traitons, et sur quelle base juridique</h2>
+      <ul>
+        <li>Pour créer et gérer votre compte : exécution de notre contrat avec vous (art. 6, par. 1, point b), du RGPD).</li>
+        <li>Pour enregistrer et afficher les données et les calendriers de vaccination : votre consentement explicite (art. 6, par. 1, point a), et art. 9, par. 2, point a), du RGPD), que vous donnez lors de votre inscription.</li>
+        <li>Pour lire les documents scannés : votre consentement explicite, à chaque fois que vous choisissez de scanner.</li>
+        <li>Pour améliorer l&rsquo;application grâce aux statistiques d&rsquo;utilisation : votre consentement (art. 6, par. 1, point a), du RGPD), uniquement si vous les acceptez.</li>
+        <li>Pour traiter les achats : exécution de notre contrat avec vous.</li>
+        <li>Pour mesurer si nos publicités dans l&rsquo;App Store conduisent à des achats Premium : notre intérêt légitime (art. 6, par. 1, point f), du RGPD).</li>
+      </ul>
+      <p>Nous n&rsquo;utilisons jamais vos données pour vous montrer des publicités ou pour vous suivre, et nous ne les vendons jamais.</p>
+    </section>
+
+    <section>
+      <h2>4. Prestataires de services</h2>
+      <p>Nous ne partageons des données qu&rsquo;avec les prestataires nécessaires au fonctionnement de VaxFile, dans le cadre d&rsquo;accords de traitement des données :</p>
+      <ul>
+        <li><strong>Supabase</strong> stocke votre compte, vos profils familiaux et vos données de vaccination sur des serveurs à Francfort, en Allemagne.</li>
+        <li><strong>OpenAI</strong> (États-Unis) lit les photos scannées et renvoie les données de vaccination. OpenAI ne les utilise pas pour l&rsquo;entraînement et les conserve au maximum 30 jours pour la détection des abus.</li>
+        <li><strong>PostHog</strong> (cloud UE) traite les statistiques d&rsquo;utilisation et les rapports d&rsquo;erreur, uniquement si vous les acceptez.</li>
+        <li><strong>RevenueCat</strong> (États-Unis) gère les achats Premium. Il reçoit l&rsquo;identifiant de votre compte et les détails de l&rsquo;achat, mais aucune donnée de vaccination.</li>
+        <li><strong>Attribution Apple Ads :</strong> si vous installez VaxFile après avoir touché une publicité dans l&rsquo;App Store, Apple nous indique la campagne, le groupe d&rsquo;annonces et le mot-clé de recherche à l&rsquo;origine de l&rsquo;installation. Nous recevons ces informations via RevenueCat et les associons à l&rsquo;identifiant de votre compte, afin de voir si nos publicités conduisent à des achats Premium. Nous ne les utilisons pas pour vous suivre dans les applications ou sur les sites web d&rsquo;autres entreprises, et VaxFile ne demande pas d&rsquo;autorisation de suivi. Base juridique : notre intérêt légitime à mesurer l&rsquo;effet de nos publicités (art. 6, par. 1, point f), du RGPD). Vous pouvez vous y opposer à tout moment en écrivant à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a>. Ces données sont supprimées avec votre compte.</li>
+        <li><strong>Resend</strong> (États-Unis) reçoit et stocke les e-mails que vous envoyez à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a>.</li>
+        <li><strong>Apple</strong> (Apple Distribution International Ltd., Irlande) confirme votre identité si vous utilisez Se connecter avec Apple.</li>
+        <li><strong>Apple et Google</strong> traitent les achats intégrés via l&rsquo;App Store et Google Play.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Transferts hors de l&rsquo;UE</h2>
+      <p>OpenAI, RevenueCat et Resend sont établis aux États-Unis. Ces transferts reposent sur les clauses contractuelles types de l&rsquo;UE. Pour Resend, celles-ci incluent l&rsquo;avenant britannique (UK Addendum) et les adaptations suisses.</p>
+    </section>
+
+    <section>
+      <h2>6. Stockage et sécurité</h2>
+      <p>Votre compte, vos profils et vos données de vaccination sont stockés dans l&rsquo;UE (Francfort), chiffrés pendant leur transmission et au repos. La sécurité au niveau des lignes (row-level security) garantit qu&rsquo;aucun autre utilisateur ne peut accéder à vos données. Les photos de profil sont stockées dans un espace de stockage privé, accessible uniquement à votre compte.</p>
+    </section>
+
+    <section>
+      <h2>7. Durée de conservation</h2>
+      <ul>
+        <li><strong>Compte, profils et données de vaccination :</strong> tant que votre compte existe. Lorsque vous supprimez votre compte, nous supprimons ces données dans un délai de 30 jours.</li>
+        <li><strong>Photos scannées :</strong> non conservées par VaxFile. OpenAI les conserve au maximum 30 jours.</li>
+        <li><strong>Statistiques d&rsquo;utilisation :</strong> conservées par PostHog jusqu&rsquo;à 1 an, et supprimées lorsque vous supprimez votre compte. La désactivation des statistiques arrête toute nouvelle collecte.</li>
+        <li><strong>E-mails d&rsquo;assistance :</strong> supprimés 1 an après le dernier message de l&rsquo;échange.</li>
+        <li><strong>Données d&rsquo;achat :</strong> aussi longtemps que l&rsquo;exige la législation fiscale et comptable.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Vos droits</h2>
+      <p>Où que vous viviez, vous avez le droit :</p>
+      <ul>
+        <li>d&rsquo;accéder aux données que nous détenons à votre sujet</li>
+        <li>de faire rectifier des données inexactes</li>
+        <li>de faire supprimer vos données</li>
+        <li>de limiter le traitement ou de vous y opposer</li>
+        <li>de recevoir vos données dans un format portable</li>
+        <li>de retirer votre consentement à tout moment, sans que cela n&rsquo;affecte le traitement effectué auparavant. Désactivez les statistiques d&rsquo;utilisation dans les Réglages. Retirer votre consentement pour vos données de vaccination signifie supprimer votre compte, car VaxFile ne peut pas fonctionner sans elles.</li>
+        <li>d&rsquo;introduire une réclamation auprès d&rsquo;une autorité de contrôle de la protection des données, par exemple dans le pays où vous vivez. En France, il s&rsquo;agit de la CNIL. Notre autorité de contrôle est la Commissaire à la protection des données et à la liberté d&rsquo;information de Berlin (Berliner Beauftragte für Datenschutz und Informationsfreiheit). En Suisse, vous pouvez vous adresser au Préposé fédéral à la protection des données et à la transparence (PFPDT).</li>
+      </ul>
+      <p>Pour exercer vos droits, écrivez à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a>. Nous vous répondons dans un délai d&rsquo;un mois.</p>
+    </section>
+
+    <section>
+      <h2>9. La fourniture de données est-elle obligatoire ?</h2>
+      <p>Aucune loi ne vous oblige à fournir des données. Pour utiliser VaxFile, vous avez besoin d&rsquo;un compte et devez consentir à ce que nous enregistrions vos données de vaccination. Le scan de documents et les statistiques d&rsquo;utilisation sont facultatifs.</p>
+    </section>
+
+    <section>
+      <h2>10. Prise de décision automatisée</h2>
+      <p>Nous ne prenons aucune décision vous concernant fondée exclusivement sur un traitement automatisé. Le scan par IA ne fait que proposer des entrées, que vous vérifiez avant de les enregistrer.</p>
+    </section>
+
+    <section>
+      <h2>11. Données des enfants</h2>
+      <p>VaxFile s&rsquo;adresse aux parents et aux personnes qui ont la charge d&rsquo;enfants. Toutes les données concernant les enfants sont saisies par le parent ou la personne en charge titulaire du compte. Nous ne collectons pas sciemment de données directement auprès d&rsquo;enfants.</p>
+    </section>
+
+    <section>
+      <h2>12. Ce site web</h2>
+      <p>vaxfile.app est hébergé par Netlify, qui traite votre adresse IP dans les journaux du serveur afin de fournir le site. Le site n&rsquo;utilise ni outil d&rsquo;analyse ni cookies.</p>
+    </section>
+
+    <section>
+      <h2>13. Modifications et contact</h2>
+      <p>Nous vous informerons des modifications importantes dans l&rsquo;application. La version en vigueur se trouve toujours sur <a href="privacy.html">vaxfile.app/fr/privacy.html</a>. Des questions ? Écrivez à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a>.</p>
+    </section>
+
+    <section id="australia">
+      <h2>14. Informations complémentaires pour les utilisateurs en Australie et au Mexique</h2>
+      <h3>Australie</h3>
+      <p>Si vous vivez en Australie, nous traitons vos informations personnelles conformément au Privacy Act 1988 (Cth) et aux Australian Privacy Principles. Les données de vaccination sont des informations de santé, qui constituent des informations sensibles au sens de cette loi. Nous ne les collectons qu&rsquo;avec votre consentement.</p>
+      <p><strong>Communication à l&rsquo;étranger :</strong> vos données sont stockées et traitées hors d&rsquo;Australie : en Allemagne (Supabase, Francfort ; cloud UE de PostHog si vous l&rsquo;acceptez) et aux États-Unis (OpenAI pour le scan, RevenueCat pour les achats, Resend pour les e-mails d&rsquo;assistance). Des accords de traitement des données obligent ces prestataires à protéger vos informations.</p>
+      <p><strong>Accès et rectification :</strong> vous pouvez consulter et corriger la plupart de vos données dans l&rsquo;application. Pour tout le reste, écrivez à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a>. Nous vous répondons dans un délai de 30 jours.</p>
+      <p><strong>Réclamations :</strong> écrivez à <a href="mailto:support@vaxfile.app">support@vaxfile.app</a> en décrivant votre préoccupation. Nous répondons aux réclamations dans un délai de 30 jours. Si notre réponse ne vous satisfait pas, vous pouvez déposer une réclamation auprès de l&rsquo;Office of the Australian Information Commissioner (OAIC) sur <a href="https://www.oaic.gov.au" target="_blank" rel="noopener">oaic.gov.au</a>.</p>
+      <p><strong>Violations de données :</strong> si une violation de données est susceptible de vous causer un préjudice grave, nous vous en informerons, ainsi que l&rsquo;OAIC, comme l&rsquo;exige le Notifiable Data Breaches scheme.</p>
+      <h3 id="mexico">Mexique</h3>
+      <p>Si vous vivez au Mexique, la version espagnole de cette politique contient l&rsquo;avis de confidentialité complet (aviso de privacidad integral) exigé par la loi fédérale mexicaine sur la protection des données personnelles détenues par des personnes privées. <a href="../es/privacy.html#mexico">Lire en espagnol</a>.</p>
+    </section>
+    <section id="availability">
+      <h2>15. Où VaxFile est disponible</h2>
+      <p>VaxFile est proposé dans l&rsquo;App Store et sur Google Play dans l&rsquo;Union européenne, en Islande, au Liechtenstein, en Norvège, au Royaume-Uni, en Suisse, aux États-Unis, au Mexique et en Australie.</p>
+      <p>VaxFile n&rsquo;est pas proposé en Türkiye. L&rsquo;application inclut le calendrier de vaccination des enfants de la Türkiye afin que les familles qui ont quitté la Türkiye puissent conserver les données antérieures de leurs enfants. Leurs données sont traitées selon la présente politique, de la même manière que pour tous les autres utilisateurs.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-row">
+        <a href="https://apps.apple.com/app/apple-store/id6763343268?pt=128817231&ct=site-fr-privacy&mt=8" class="appstore-badge" aria-label="Télécharger VaxFile dans l’App Store">
+          <img
+            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+            alt="Télécharger dans l’App Store"
+          />
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.vaxfile.app&referrer=utm_source%3Dvaxfile-site%26utm_medium%3Dfr%26utm_campaign%3Dprivacy" class="appstore-badge" aria-label="Obtenir VaxFile sur Google Play">
+          <img src="../assets/google-play-badge.png" alt="Disponible sur Google Play" style="height: 52px; width: auto; display: block;">
+        </a>
+        <a href="/en/vaccination-schedules.html" class="footer-link" hreflang="en">Calendriers de vaccination (en anglais)</a>
+        <a href="support.html" class="footer-link">Assistance</a>
+        <a href="privacy.html" class="footer-link">Confidentialité</a>
+        <a href="terms.html" class="footer-link">Conditions d’utilisation</a>
+        <a href="/en/impressum.html" class="footer-link">Mentions légales</a>
+      </div>
+      <p class="copyright">© 2026 VaxFile. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function drawContact() {
+        var canvas = document.getElementById('contact-canvas');
+        if (!canvas) return;
+        var ctx = canvas.getContext('2d');
+        var dpr = window.devicePixelRatio || 1;
+
+        var lines = [
+          'R Beeftink',
+          'Boyenstr 33',
+          '10115 Berlin',
+          'Allemagne'
+        ];
+
+        var fontSize = 16;
+        var lineHeight = Math.round(fontSize * 1.6);
+        var paddingY = 4;
+        var fontStack = "'DM Sans', system-ui, -apple-system, sans-serif";
+
+        // Measure widest line
+        ctx.font = '400 ' + fontSize + "px " + fontStack;
+        var maxWidth = 0;
+        for (var i = 0; i < lines.length; i++) {
+          var w = ctx.measureText(lines[i]).width;
+          if (w > maxWidth) maxWidth = w;
+        }
+
+        var cssWidth = Math.ceil(maxWidth) + 2;
+        var cssHeight = lineHeight * lines.length + paddingY * 2;
+
+        canvas.style.width = cssWidth + 'px';
+        canvas.style.height = cssHeight + 'px';
+        canvas.width = Math.round(cssWidth * dpr);
+        canvas.height = Math.round(cssHeight * dpr);
+
+        ctx.scale(dpr, dpr);
+        ctx.clearRect(0, 0, cssWidth, cssHeight);
+        ctx.fillStyle = '#355B4F';
+        ctx.font = '400 ' + fontSize + "px " + fontStack;
+        ctx.textBaseline = 'top';
+
+        for (var j = 0; j < lines.length; j++) {
+          ctx.fillText(lines[j], 0, paddingY + j * lineHeight + (lineHeight - fontSize) / 2);
+        }
+      }
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(drawContact).catch(drawContact);
+      } else if (document.readyState === 'complete') {
+        drawContact();
+      } else {
+        window.addEventListener('load', drawContact);
+      }
+    })();
+  </script>
+
+  <script>
+    (function() {
+      var switcher = document.getElementById('lang-switcher');
+      var btn = document.getElementById('lang-btn');
+      if (!switcher || !btn) return;
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var open = switcher.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function() {
+        switcher.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          switcher.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
