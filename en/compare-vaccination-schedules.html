@@ -650,6 +650,7 @@
       [[CF, A], [CT, B]].forEach(function (pair) {
         var parts = seasonal.map(function (code) {
           var l = pair[1][code];
+          if (code === 'influenza' && pair[0].flu) return names[code] + ': ' + pair[0].flu + '.';
           if (!l) return names[code] + ': not in the routine childhood schedule.';
           return names[code] + ': ' + l.map(function (e) { return e.notes.length ? e.notes.join(' ') : 'from ' + age(e.w).toLowerCase(); }).join('; ') + (/[.]$/.test(l[l.length - 1].notes.join(' ')) ? '' : '.');
         });
