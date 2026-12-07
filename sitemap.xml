@@ -254,7 +254,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/vaccination-schedules.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -263,7 +263,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/vaccination-schedules.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/vaccination-schedules.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -644,5 +644,23 @@
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/en/france-vaccination-schedule.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/france-vaccination-schedule.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/calendrier-vaccinal-france.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/france-vaccination-schedule.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vaxfile.app/fr/calendrier-vaccinal-france.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.vaxfile.app/fr/calendrier-vaccinal-france.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vaxfile.app/en/france-vaccination-schedule.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vaxfile.app/en/france-vaccination-schedule.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

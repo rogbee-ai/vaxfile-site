@@ -27,6 +27,7 @@ Key facts:
 - [Türkiye vaccination schedule](https://www.vaxfile.app/en/turkiye-vaccination-schedule.html)
 - [Denmark vaccination schedule](https://www.vaxfile.app/en/denmark-vaccination-schedule.html)
 - [Sweden vaccination schedule](https://www.vaxfile.app/en/sweden-vaccination-schedule.html)
+- [France vaccination schedule](https://www.vaxfile.app/en/france-vaccination-schedule.html) ([Français](https://www.vaxfile.app/fr/calendrier-vaccinal-france.html))
 
 ## Moving abroad with children
 
