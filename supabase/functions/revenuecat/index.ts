@@ -45,8 +45,29 @@ Deno.serve(async (req) => {
     const data = await response.json() as { summary?: { total?: Record<string, number> } }
     const totalPurchases = data.summary?.total?.['Non-subscription Purchases'] ?? null
 
+    // Revenue chart (RevenueCat reports charts in USD). Failure here must not break the purchase count.
+    let totalRevenue: number | null = null
+    let revenueRaw: unknown = null
+    try {
+      const revRes = await fetch(
+        `https://api.revenuecat.com/v2/projects/${projectId}/charts/revenue`,
+        { headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' } },
+      )
+      if (revRes.ok) {
+        const rev = await revRes.json() as { summary?: { total?: Record<string, number> } }
+        revenueRaw = rev.summary
+        const totals = rev.summary?.total ?? {}
+        const key = Object.keys(totals).find((k) => /revenue/i.test(k)) ?? Object.keys(totals)[0]
+        totalRevenue = key !== undefined && typeof totals[key] === 'number' ? totals[key] : null
+      } else {
+        revenueRaw = { status: revRes.status, body: await revRes.text() }
+      }
+    } catch (e) {
+      revenueRaw = { error: String(e) }
+    }
+
     return new Response(
-      JSON.stringify({ rcTotalPurchases: totalPurchases }),
+      JSON.stringify({ rcTotalPurchases: totalPurchases, rcTotalRevenue: totalRevenue, ...(debug ? { revenueRaw } : {}) }),
       { headers: { ...corsHeaders, 'Content-Type': 'application/json' } },
     )
   } catch (error) {

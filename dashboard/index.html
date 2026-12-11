@@ -106,6 +106,7 @@
         totalPurchased: 0,
         allTimePurchased: 0,
         rcTotalPurchases: null,
+        rcTotalRevenue: null,
       };
 
       // ─── Theme ────────────────────────────────────────────────────────────────────
@@ -315,6 +316,7 @@
                   totalPurchased: Number(purchases.totalPurchased) || 0,
                   allTimePurchased: Number(purchases.allTimePurchased) || 0,
                   rcTotalPurchases: rc.rcTotalPurchases ?? null,
+                  rcTotalRevenue: rc.rcTotalRevenue ?? null,
                 };
                 cache[rangeParam] = result;
                 setData(result);
@@ -515,7 +517,7 @@
               {activeTab === "purchases" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: 14 }}>
-                    <StatCard label="Total Purchases" value={d.rcTotalPurchases} color={theme.success} sub="all time · RevenueCat" dimmed={loading} />
+                    <StatCard label="Total Purchases" value={d.rcTotalPurchases} color={theme.success} sub={d.rcTotalRevenue != null ? `$${Number(d.rcTotalRevenue).toFixed(2)} · all time · RevenueCat` : "all time · RevenueCat"} dimmed={loading} />
                     <StatCard label="Upsell Views" value={d.totalUpsells} color="#6366f1" dimmed={loading} optIn={true} />
                     <StatCard label="Purchase Tapped" value={d.totalPurchaseTapped} color="#f59e0b" dimmed={loading} optIn={true} />
                     <StatCard label="Purchased" value={d.totalPurchased} color={theme.success} sub={timeRange} dimmed={loading} optIn={true} />
