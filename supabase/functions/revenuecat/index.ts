@@ -45,12 +45,12 @@ Deno.serve(async (req) => {
     const data = await response.json() as { summary?: { total?: Record<string, number> } }
     const totalPurchases = data.summary?.total?.['Non-subscription Purchases'] ?? null
 
-    // Revenue chart (RevenueCat reports charts in USD). Failure here must not break the purchase count.
+    // Revenue chart (requesting EUR via currency param). Failure here must not break the purchase count.
     let totalRevenue: number | null = null
     let revenueRaw: unknown = null
     try {
       const revRes = await fetch(
-        `https://api.revenuecat.com/v2/projects/${projectId}/charts/revenue`,
+        `https://api.revenuecat.com/v2/projects/${projectId}/charts/revenue?currency=EUR`,
         { headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' } },
       )
       if (revRes.ok) {
