@@ -68,6 +68,8 @@ function readScalarFromResponse(payload: unknown): number {
   const results = (payload as { results?: unknown }).results
   if (Array.isArray(results)) {
     const first = results[0]
+    // HogQL returns rows as arrays: results: [[1]]
+    if (Array.isArray(first)) return Number(first[0]) || 0
     if (typeof first === 'number') return first
     if (first && typeof first === 'object' && 'count' in first) {
       return Number((first as { count: unknown }).count) || 0
@@ -79,20 +81,24 @@ function readScalarFromResponse(payload: unknown): number {
   return 0
 }
 
-function parseErrorTypes(payload: unknown): Array<{ name: string; count: number }> {
+function parseErrorTypes(payload: unknown): Array<{ name: string; count: number; isCrash?: boolean }> {
   if (!payload || typeof payload !== 'object') return []
   const results = (payload as { results?: unknown }).results
   if (!Array.isArray(results)) return []
 
   return results
     .map((row) => {
+      // HogQL returns rows as arrays: [name, count]
+      if (Array.isArray(row)) {
+        return { name: String(row[0] ?? 'Unknown'), count: Number(row[1] ?? 0) || 0, isCrash: row.length > 2 ? Number(row[2]) === 1 : undefined }
+      }
       if (!row || typeof row !== 'object') return null
       const r = row as Record<string, unknown>
       const name = String(r.name ?? r.exception_type ?? r['$exception_type'] ?? 'Unknown')
       const count = Number(r.count ?? r.value ?? 0) || 0
-      return { name, count }
+      return { name, count, isCrash: undefined }
     })
-    .filter((row): row is { name: string; count: number } => row !== null)
+    .filter((row): row is { name: string; count: number; isCrash?: boolean } => row !== null)
 }
 
 Deno.serve(async (req) => {
@@ -141,15 +147,15 @@ Deno.serve(async (req) => {
       `,
     }
 
-    const errorTypesQuery = {
+    const buildErrorTypesQuery = (exceptionLabel: string, withCrashFlag = false) => ({
       kind: 'HogQLQuery',
       query: `
         SELECT
           multiIf(
-            event = '$exception', coalesce(nullIf(properties.$exception_type, ''), '$exception'),
+            event = '$exception', ${exceptionLabel},
             coalesce(nullIf(properties.error_type, ''), 'app_error')
           ) AS name,
-          count() AS count
+          count() AS count${withCrashFlag ? ",\n          max(if(event = '$exception', 1, 0)) AS is_crash" : ''}
         FROM events
         WHERE (event = '$exception' OR event = 'app_error')
           AND (${dateFilterSql})
@@ -158,13 +164,32 @@ Deno.serve(async (req) => {
         ORDER BY count DESC
         LIMIT 10
       `,
-    }
+    })
 
-    const [totalErrorsRaw, totalCrashesRaw, errorTypesRaw] = await Promise.all([
+    // Plain label (known to work), and a richer one built from $exception_list (type: message).
+    const plainLabel = "coalesce(nullIf(properties.$exception_type, ''), '$exception')"
+    const richLabel = `coalesce(
+      nullIf(concat(
+        JSONExtractString(properties, '$exception_list', 1, 'type'),
+        ': ',
+        substring(JSONExtractString(properties, '$exception_list', 1, 'value'), 1, 120)
+      ), ': '),
+      ${plainLabel}
+    )`
+
+    const [totalErrorsRaw, totalCrashesRaw] = await Promise.all([
       posthogQuery(apiUrl, token, totalErrorsQuery),
       posthogQuery(apiUrl, token, totalCrashesQuery),
-      posthogQuery(apiUrl, token, errorTypesQuery),
     ])
+
+    let errorTypesRaw: unknown
+    let labelQueryError: string | null = null
+    try {
+      errorTypesRaw = await posthogQuery(apiUrl, token, buildErrorTypesQuery(richLabel, true))
+    } catch (e) {
+      labelQueryError = e instanceof Error ? e.message : String(e)
+      errorTypesRaw = await posthogQuery(apiUrl, token, buildErrorTypesQuery(plainLabel))
+    }
 
     const totalErrors = readScalarFromResponse(totalErrorsRaw)
     const totalCrashes = readScalarFromResponse(totalCrashesRaw)
@@ -175,6 +200,7 @@ Deno.serve(async (req) => {
         totalErrors,
         totalCrashes,
         errorTypes,
+        ...(requestUrl.searchParams.get('debug') === '1' ? { labelQueryError } : {}),
       }),
       {
         headers: {
